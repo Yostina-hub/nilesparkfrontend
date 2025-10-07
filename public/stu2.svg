@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <radialGradient id="b" cx="0%" cy="0%" r="125.945%" fx="0%" fy="0%">
+      <stop stop-color="#FFE200" offset="3.496%"/>
+      <stop stop-color="#FFE200" stop-opacity="0" offset="100%"/>
+    </radialGradient>
+    <rect id="a" width="420" height="420"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <use fill="#B0D500" xlink:href="#a"/>
+    <use fill="url(#b)" xlink:href="#a"/>
+  </g>
+</svg>
